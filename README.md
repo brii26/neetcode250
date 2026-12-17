@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 42 | 53.8% |
-| Rust | 34 | 43.6% |
-| Python | 2 | 2.6% |
+| C++ | 43 | 54.4% |
+| Rust | 34 | 43.0% |
+| Python | 2 | 2.5% |
 
 ## Progress tracker
 
-**63 / 250 solved (25.2%)**
+**64 / 250 solved (25.6%)**
 
-![Progress](https://progress-bar.xyz/63/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/64/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/55/?scale=100&suffix=%25%20(33/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/57/?scale=100&suffix=%25%20(34/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/19/?scale=100&suffix=%25%20(30/155)&width=300&progress_color=eab308)
@@ -35,7 +35,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Stack | 1 | 15 | 6.7% |
 | Binary Search | 5 | 14 | 35.7% |
 | Linked List | 6 | 14 | 42.9% |
-| Trees | 10 | 23 | 43.5% |
+| Trees | 11 | 23 | 47.8% |
 | Tries | 1 | 4 | 25.0% |
 | Heap / Priority Queue | 0 | 12 | 0.0% |
 | Backtracking | 8 | 16 | 50.0% |
@@ -176,11 +176,11 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Trees</strong> (10/23)</summary>
+<summary><strong>Trees</strong> (11/23)</summary>
 
 - [x] [Invert Binary Tree](<Data Structures & Algorithms/invert-a-binary-tree>)
 - [x] [Maximum Depth of Binary Tree](<Data Structures & Algorithms/depth-of-binary-tree>)
-- [ ] Diameter of Binary Tree
+- [x] [Diameter of Binary Tree](<Data Structures & Algorithms/binary-tree-diameter>)
 - [x] [Balanced Binary Tree](<Data Structures & Algorithms/balanced-binary-tree>)
 - [x] [Same Tree](<Data Structures & Algorithms/same-binary-tree>)
 - [x] [Subtree of Another Tree](<Data Structures & Algorithms/subtree-of-a-binary-tree>)
