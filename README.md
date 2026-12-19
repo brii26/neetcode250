@@ -8,9 +8,9 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 45 | 55.6% |
-| Rust | 34 | 42.0% |
-| Python | 2 | 2.5% |
+| C++ | 46 | 56.1% |
+| Rust | 34 | 41.5% |
+| Python | 2 | 2.4% |
 
 ## Progress tracker
 
