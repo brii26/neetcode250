@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 46 | 56.1% |
-| Rust | 34 | 41.5% |
+| C++ | 47 | 56.6% |
+| Rust | 34 | 41.0% |
 | Python | 2 | 2.4% |
 
 ## Progress tracker
 
-**66 / 250 solved (26.4%)**
+**67 / 250 solved (26.8%)**
 
-![Progress](https://progress-bar.xyz/66/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/67/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/58/?scale=100&suffix=%25%20(35/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/60/?scale=100&suffix=%25%20(36/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/19/?scale=100&suffix=%25%20(30/155)&width=300&progress_color=eab308)
@@ -30,7 +30,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
 | Arrays & Hashing | 11 | 22 | 50.0% |
-| Two Pointers | 9 | 13 | 69.2% |
+| Two Pointers | 10 | 13 | 76.9% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 1 | 15 | 6.7% |
 | Binary Search | 5 | 14 | 35.7% |
@@ -81,7 +81,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Two Pointers</strong> (9/13)</summary>
+<summary><strong>Two Pointers</strong> (10/13)</summary>
 
 - [x] [Valid Palindrome](<Data Structures & Algorithms/is-palindrome>)
 - [x] [Two Sum II (Sorted Array)](<Data Structures & Algorithms/two-integer-sum-ii>)
@@ -92,7 +92,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Valid Palindrome II](<Data Structures & Algorithms/valid-palindrome-ii>)
 - [x] [Merge Strings Alternately](<Data Structures & Algorithms/merge-strings-alternately>)
 - [x] [Merge Sorted Array](<Data Structures & Algorithms/merge-sorted-array>)
-- [ ] Remove Duplicates From Sorted Array
+- [x] [Remove Duplicates From Sorted Array](<Data Structures & Algorithms/remove-duplicates-from-sorted-array>)
 - [ ] 4Sum
 - [ ] Rotate Array
 - [ ] Boats to Save People
