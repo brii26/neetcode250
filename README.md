@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 48 | 57.1% |
-| Rust | 34 | 40.5% |
+| C++ | 49 | 57.6% |
+| Rust | 34 | 40.0% |
 | Python | 2 | 2.4% |
 
 ## Progress tracker
 
-**67 / 250 solved (26.8%)**
+**68 / 250 solved (27.2%)**
 
-![Progress](https://progress-bar.xyz/67/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/68/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/60/?scale=100&suffix=%25%20(36/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/19/?scale=100&suffix=%25%20(30/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/20/?scale=100&suffix=%25%20(31/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/3/?scale=100&suffix=%25%20(1/35)&width=300&progress_color=ef4444)
@@ -35,7 +35,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Stack | 1 | 15 | 6.7% |
 | Binary Search | 5 | 14 | 35.7% |
 | Linked List | 6 | 14 | 42.9% |
-| Trees | 11 | 23 | 47.8% |
+| Trees | 12 | 23 | 52.2% |
 | Tries | 1 | 4 | 25.0% |
 | Heap / Priority Queue | 0 | 12 | 0.0% |
 | Backtracking | 8 | 16 | 50.0% |
@@ -176,7 +176,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Trees</strong> (11/23)</summary>
+<summary><strong>Trees</strong> (12/23)</summary>
 
 - [x] [Invert Binary Tree](<Data Structures & Algorithms/invert-a-binary-tree>)
 - [x] [Maximum Depth of Binary Tree](<Data Structures & Algorithms/depth-of-binary-tree>)
@@ -184,7 +184,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Balanced Binary Tree](<Data Structures & Algorithms/balanced-binary-tree>)
 - [x] [Same Tree](<Data Structures & Algorithms/same-binary-tree>)
 - [x] [Subtree of Another Tree](<Data Structures & Algorithms/subtree-of-a-binary-tree>)
-- [ ] Lowest Common Ancestor of a BST
+- [x] [Lowest Common Ancestor of a BST](<Data Structures & Algorithms/lowest-common-ancestor-in-binary-search-tree>)
 - [ ] Binary Tree Level Order Traversal
 - [ ] Binary Tree Right Side View
 - [x] [Count Good Nodes in Binary Tree](<Data Structures & Algorithms/count-good-nodes-in-binary-tree>)
