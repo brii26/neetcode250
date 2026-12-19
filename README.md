@@ -8,15 +8,15 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 43 | 54.4% |
-| Rust | 34 | 43.0% |
+| C++ | 44 | 55.0% |
+| Rust | 34 | 42.5% |
 | Python | 2 | 2.5% |
 
 ## Progress tracker
 
-**64 / 250 solved (25.6%)**
+**65 / 250 solved (26.0%)**
 
-![Progress](https://progress-bar.xyz/64/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/65/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/57/?scale=100&suffix=%25%20(34/60)&width=300&progress_color=22c55e)
@@ -25,12 +25,12 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 ![Medium](https://progress-bar.xyz/19/?scale=100&suffix=%25%20(30/155)&width=300&progress_color=eab308)
 
 **Hard**  
-![Hard](https://progress-bar.xyz/0/?scale=100&suffix=%25%20(0/35)&width=300&progress_color=ef4444)
+![Hard](https://progress-bar.xyz/3/?scale=100&suffix=%25%20(1/35)&width=300&progress_color=ef4444)
 
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
 | Arrays & Hashing | 11 | 22 | 50.0% |
-| Two Pointers | 7 | 13 | 53.8% |
+| Two Pointers | 8 | 13 | 61.5% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 1 | 15 | 6.7% |
 | Binary Search | 5 | 14 | 35.7% |
@@ -81,13 +81,13 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Two Pointers</strong> (7/13)</summary>
+<summary><strong>Two Pointers</strong> (8/13)</summary>
 
 - [x] [Valid Palindrome](<Data Structures & Algorithms/is-palindrome>)
 - [x] [Two Sum II (Sorted Array)](<Data Structures & Algorithms/two-integer-sum-ii>)
 - [x] [3Sum](<Data Structures & Algorithms/three-integer-sum>)
 - [x] [Container With Most Water](<Data Structures & Algorithms/max-water-container>)
-- [ ] Trapping Rain Water
+- [x] [Trapping Rain Water](<Data Structures & Algorithms/trapping-rain-water>)
 - [x] [Reverse String](<Data Structures & Algorithms/reverse-string>)
 - [x] [Valid Palindrome II](<Data Structures & Algorithms/valid-palindrome-ii>)
 - [x] [Merge Strings Alternately](<Data Structures & Algorithms/merge-strings-alternately>)
