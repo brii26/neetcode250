@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 53 | 59.6% |
-| Rust | 34 | 38.2% |
+| C++ | 54 | 60.0% |
+| Rust | 34 | 37.8% |
 | Python | 2 | 2.2% |
 
 ## Progress tracker
 
-**70 / 250 solved (28.0%)**
+**71 / 250 solved (28.4%)**
 
-![Progress](https://progress-bar.xyz/70/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/71/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/60/?scale=100&suffix=%25%20(36/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/21/?scale=100&suffix=%25%20(32/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/21/?scale=100&suffix=%25%20(33/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -35,7 +35,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Stack | 2 | 15 | 13.3% |
 | Binary Search | 5 | 14 | 35.7% |
 | Linked List | 6 | 14 | 42.9% |
-| Trees | 13 | 23 | 56.5% |
+| Trees | 14 | 23 | 60.9% |
 | Tries | 1 | 4 | 25.0% |
 | Heap / Priority Queue | 0 | 12 | 0.0% |
 | Backtracking | 8 | 16 | 50.0% |
@@ -176,7 +176,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Trees</strong> (13/23)</summary>
+<summary><strong>Trees</strong> (14/23)</summary>
 
 - [x] [Invert Binary Tree](<Data Structures & Algorithms/invert-a-binary-tree>)
 - [x] [Maximum Depth of Binary Tree](<Data Structures & Algorithms/depth-of-binary-tree>)
@@ -200,7 +200,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Delete Node in a BST
 - [ ] Construct Quad Tree
 - [ ] House Robber III
-- [ ] Delete Leaves With a Given Value
+- [x] [Delete Leaves With a Given Value](<Data Structures & Algorithms/delete-leaves-with-a-given-value>)
 
 </details>
 
