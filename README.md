@@ -8,15 +8,15 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 52 | 59.1% |
-| Rust | 34 | 38.6% |
-| Python | 2 | 2.3% |
+| C++ | 53 | 59.6% |
+| Rust | 34 | 38.2% |
+| Python | 2 | 2.2% |
 
 ## Progress tracker
 
-**69 / 250 solved (27.6%)**
+**70 / 250 solved (28.0%)**
 
-![Progress](https://progress-bar.xyz/69/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/70/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/60/?scale=100&suffix=%25%20(36/60)&width=300&progress_color=22c55e)
@@ -25,14 +25,14 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 ![Medium](https://progress-bar.xyz/21/?scale=100&suffix=%25%20(32/155)&width=300&progress_color=eab308)
 
 **Hard**  
-![Hard](https://progress-bar.xyz/3/?scale=100&suffix=%25%20(1/35)&width=300&progress_color=ef4444)
+![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
 
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
 | Arrays & Hashing | 11 | 22 | 50.0% |
 | Two Pointers | 10 | 13 | 76.9% |
 | Sliding Window | 1 | 9 | 11.1% |
-| Stack | 1 | 15 | 6.7% |
+| Stack | 2 | 15 | 13.3% |
 | Binary Search | 5 | 14 | 35.7% |
 | Linked List | 6 | 14 | 42.9% |
 | Trees | 13 | 23 | 56.5% |
@@ -115,7 +115,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Stack</strong> (1/15)</summary>
+<summary><strong>Stack</strong> (2/15)</summary>
 
 - [x] [Valid Parentheses](<Data Structures & Algorithms/validate-parentheses>)
 - [ ] Min Stack
@@ -123,7 +123,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Generate Parentheses
 - [ ] Daily Temperatures
 - [ ] Car Fleet
-- [ ] Largest Rectangle in Histogram
+- [x] [Largest Rectangle in Histogram](<Data Structures & Algorithms/largest-rectangle-in-histogram>)
 - [ ] Baseball Game
 - [ ] Implement Stack Using Queues
 - [ ] Implement Queue using Stacks
