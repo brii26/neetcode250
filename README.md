@@ -8,28 +8,28 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 60 | 62.5% |
-| Rust | 34 | 35.4% |
+| C++ | 61 | 62.9% |
+| Rust | 34 | 35.1% |
 | Python | 2 | 2.1% |
 
 ## Progress tracker
 
-**75 / 250 solved (30.0%)**
+**76 / 250 solved (30.4%)**
 
-![Progress](https://progress-bar.xyz/75/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/76/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/21/?scale=100&suffix=%25%20(33/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/22/?scale=100&suffix=%25%20(34/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
 
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
-| Arrays & Hashing | 15 | 22 | 68.2% |
+| Arrays & Hashing | 16 | 22 | 72.7% |
 | Two Pointers | 10 | 13 | 76.9% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 2 | 15 | 13.3% |
@@ -53,7 +53,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 ## Solutions by pattern
 
 <details>
-<summary><strong>Arrays & Hashing</strong> (15/22)</summary>
+<summary><strong>Arrays & Hashing</strong> (16/22)</summary>
 
 - [x] [Contains Duplicate](<Data Structures & Algorithms/duplicate-integer>)
 - [x] [Valid Anagram](<Data Structures & Algorithms/is-anagram>)
@@ -71,7 +71,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Design HashSet](<Data Structures & Algorithms/design-hashset>)
 - [x] [Design HashMap](<Data Structures & Algorithms/design-hashmap>)
 - [ ] Sort an Array
-- [ ] Sort Colors
+- [x] [Sort Colors](<Data Structures & Algorithms/sort-colors>)
 - [ ] Range Sum Query 2D Immutable
 - [ ] Best Time to Buy And Sell Stock II
 - [ ] Majority Element II
