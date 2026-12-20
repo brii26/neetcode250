@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 56 | 60.9% |
-| Rust | 34 | 37.0% |
+| C++ | 57 | 61.3% |
+| Rust | 34 | 36.6% |
 | Python | 2 | 2.2% |
 
 ## Progress tracker
 
-**71 / 250 solved (28.4%)**
+**72 / 250 solved (28.8%)**
 
-![Progress](https://progress-bar.xyz/71/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/72/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/60/?scale=100&suffix=%25%20(36/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/62/?scale=100&suffix=%25%20(37/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/21/?scale=100&suffix=%25%20(33/155)&width=300&progress_color=eab308)
@@ -29,7 +29,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
-| Arrays & Hashing | 11 | 22 | 50.0% |
+| Arrays & Hashing | 12 | 22 | 54.5% |
 | Two Pointers | 10 | 13 | 76.9% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 2 | 15 | 13.3% |
@@ -53,7 +53,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 ## Solutions by pattern
 
 <details>
-<summary><strong>Arrays & Hashing</strong> (11/22)</summary>
+<summary><strong>Arrays & Hashing</strong> (12/22)</summary>
 
 - [x] [Contains Duplicate](<Data Structures & Algorithms/duplicate-integer>)
 - [x] [Valid Anagram](<Data Structures & Algorithms/is-anagram>)
@@ -66,7 +66,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Longest Consecutive Sequence](<Data Structures & Algorithms/longest-consecutive-sequence>)
 - [x] [Concatenation of Array](<Data Structures & Algorithms/concatenation-of-array>)
 - [x] [Longest Common Prefix](<Data Structures & Algorithms/longest-common-prefix>)
-- [ ] Remove Element
+- [x] [Remove Element](<Data Structures & Algorithms/remove-element>)
 - [ ] Majority Element
 - [ ] Design HashSet
 - [ ] Design HashMap
