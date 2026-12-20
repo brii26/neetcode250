@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 64 | 64.0% |
-| Rust | 34 | 34.0% |
+| C++ | 65 | 64.4% |
+| Rust | 34 | 33.7% |
 | Python | 2 | 2.0% |
 
 ## Progress tracker
 
-**76 / 250 solved (30.4%)**
+**77 / 250 solved (30.8%)**
 
-![Progress](https://progress-bar.xyz/76/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/77/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/22/?scale=100&suffix=%25%20(34/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/23/?scale=100&suffix=%25%20(35/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -41,7 +41,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Backtracking | 8 | 16 | 50.0% |
 | Graphs | 3 | 21 | 14.3% |
 | Advanced Graphs | 0 | 10 | 0.0% |
-| 1-D Dynamic Programming | 3 | 17 | 17.6% |
+| 1-D Dynamic Programming | 4 | 17 | 23.5% |
 | 2-D Dynamic Programming | 1 | 16 | 6.2% |
 | Greedy | 1 | 14 | 7.1% |
 | Intervals | 1 | 7 | 14.3% |
@@ -298,11 +298,11 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>1-D Dynamic Programming</strong> (3/17)</summary>
+<summary><strong>1-D Dynamic Programming</strong> (4/17)</summary>
 
 - [x] [Climbing Stairs](<Data Structures & Algorithms/count-ways-to-climb>)
 - [x] [Min Cost Climbing Stairs](<Data Structures & Algorithms/min-cost-climbing-stairs>)
-- [ ] House Robber
+- [x] [House Robber](<Data Structures & Algorithms/house-robber>)
 - [ ] House Robber II
 - [ ] Longest Palindromic Substring
 - [ ] Palindromic Substrings
