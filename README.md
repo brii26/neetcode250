@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 58 | 61.7% |
-| Rust | 34 | 36.2% |
+| C++ | 59 | 62.1% |
+| Rust | 34 | 35.8% |
 | Python | 2 | 2.1% |
 
 ## Progress tracker
 
-**73 / 250 solved (29.2%)**
+**74 / 250 solved (29.6%)**
 
-![Progress](https://progress-bar.xyz/73/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/74/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/63/?scale=100&suffix=%25%20(38/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/65/?scale=100&suffix=%25%20(39/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/21/?scale=100&suffix=%25%20(33/155)&width=300&progress_color=eab308)
@@ -29,7 +29,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
-| Arrays & Hashing | 13 | 22 | 59.1% |
+| Arrays & Hashing | 14 | 22 | 63.6% |
 | Two Pointers | 10 | 13 | 76.9% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 2 | 15 | 13.3% |
@@ -53,7 +53,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 ## Solutions by pattern
 
 <details>
-<summary><strong>Arrays & Hashing</strong> (13/22)</summary>
+<summary><strong>Arrays & Hashing</strong> (14/22)</summary>
 
 - [x] [Contains Duplicate](<Data Structures & Algorithms/duplicate-integer>)
 - [x] [Valid Anagram](<Data Structures & Algorithms/is-anagram>)
@@ -68,7 +68,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Longest Common Prefix](<Data Structures & Algorithms/longest-common-prefix>)
 - [x] [Remove Element](<Data Structures & Algorithms/remove-element>)
 - [x] [Majority Element](<Data Structures & Algorithms/majority-element>)
-- [ ] Design HashSet
+- [x] [Design HashSet](<Data Structures & Algorithms/design-hashset>)
 - [ ] Design HashMap
 - [ ] Sort an Array
 - [ ] Sort Colors
