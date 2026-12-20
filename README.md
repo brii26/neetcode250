@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 57 | 61.3% |
-| Rust | 34 | 36.6% |
-| Python | 2 | 2.2% |
+| C++ | 58 | 61.7% |
+| Rust | 34 | 36.2% |
+| Python | 2 | 2.1% |
 
 ## Progress tracker
 
-**72 / 250 solved (28.8%)**
+**73 / 250 solved (29.2%)**
 
-![Progress](https://progress-bar.xyz/72/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/73/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/62/?scale=100&suffix=%25%20(37/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/63/?scale=100&suffix=%25%20(38/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/21/?scale=100&suffix=%25%20(33/155)&width=300&progress_color=eab308)
@@ -29,7 +29,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
-| Arrays & Hashing | 12 | 22 | 54.5% |
+| Arrays & Hashing | 13 | 22 | 59.1% |
 | Two Pointers | 10 | 13 | 76.9% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 2 | 15 | 13.3% |
@@ -53,7 +53,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 ## Solutions by pattern
 
 <details>
-<summary><strong>Arrays & Hashing</strong> (12/22)</summary>
+<summary><strong>Arrays & Hashing</strong> (13/22)</summary>
 
 - [x] [Contains Duplicate](<Data Structures & Algorithms/duplicate-integer>)
 - [x] [Valid Anagram](<Data Structures & Algorithms/is-anagram>)
@@ -67,7 +67,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Concatenation of Array](<Data Structures & Algorithms/concatenation-of-array>)
 - [x] [Longest Common Prefix](<Data Structures & Algorithms/longest-common-prefix>)
 - [x] [Remove Element](<Data Structures & Algorithms/remove-element>)
-- [ ] Majority Element
+- [x] [Majority Element](<Data Structures & Algorithms/majority-element>)
 - [ ] Design HashSet
 - [ ] Design HashMap
 - [ ] Sort an Array
