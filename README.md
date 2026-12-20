@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 59 | 62.1% |
-| Rust | 34 | 35.8% |
+| C++ | 60 | 62.5% |
+| Rust | 34 | 35.4% |
 | Python | 2 | 2.1% |
 
 ## Progress tracker
 
-**74 / 250 solved (29.6%)**
+**75 / 250 solved (30.0%)**
 
-![Progress](https://progress-bar.xyz/74/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/75/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/65/?scale=100&suffix=%25%20(39/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/21/?scale=100&suffix=%25%20(33/155)&width=300&progress_color=eab308)
@@ -29,7 +29,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
-| Arrays & Hashing | 14 | 22 | 63.6% |
+| Arrays & Hashing | 15 | 22 | 68.2% |
 | Two Pointers | 10 | 13 | 76.9% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 2 | 15 | 13.3% |
@@ -53,7 +53,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 ## Solutions by pattern
 
 <details>
-<summary><strong>Arrays & Hashing</strong> (14/22)</summary>
+<summary><strong>Arrays & Hashing</strong> (15/22)</summary>
 
 - [x] [Contains Duplicate](<Data Structures & Algorithms/duplicate-integer>)
 - [x] [Valid Anagram](<Data Structures & Algorithms/is-anagram>)
@@ -69,7 +69,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Remove Element](<Data Structures & Algorithms/remove-element>)
 - [x] [Majority Element](<Data Structures & Algorithms/majority-element>)
 - [x] [Design HashSet](<Data Structures & Algorithms/design-hashset>)
-- [ ] Design HashMap
+- [x] [Design HashMap](<Data Structures & Algorithms/design-hashmap>)
 - [ ] Sort an Array
 - [ ] Sort Colors
 - [ ] Range Sum Query 2D Immutable
