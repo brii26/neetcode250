@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 65 | 64.4% |
-| Rust | 34 | 33.7% |
+| C++ | 66 | 64.7% |
+| Rust | 34 | 33.3% |
 | Python | 2 | 2.0% |
 
 ## Progress tracker
 
-**77 / 250 solved (30.8%)**
+**78 / 250 solved (31.2%)**
 
-![Progress](https://progress-bar.xyz/77/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/78/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/23/?scale=100&suffix=%25%20(35/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/23/?scale=100&suffix=%25%20(36/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -30,7 +30,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
 | Arrays & Hashing | 16 | 22 | 72.7% |
-| Two Pointers | 10 | 13 | 76.9% |
+| Two Pointers | 11 | 13 | 84.6% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 2 | 15 | 13.3% |
 | Binary Search | 5 | 14 | 35.7% |
@@ -81,7 +81,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Two Pointers</strong> (10/13)</summary>
+<summary><strong>Two Pointers</strong> (11/13)</summary>
 
 - [x] [Valid Palindrome](<Data Structures & Algorithms/is-palindrome>)
 - [x] [Two Sum II (Sorted Array)](<Data Structures & Algorithms/two-integer-sum-ii>)
@@ -95,7 +95,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Remove Duplicates From Sorted Array](<Data Structures & Algorithms/remove-duplicates-from-sorted-array>)
 - [ ] 4Sum
 - [ ] Rotate Array
-- [ ] Boats to Save People
+- [x] [Boats to Save People](<Data Structures & Algorithms/boats-to-save-people>)
 
 </details>
 
