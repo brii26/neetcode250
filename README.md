@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 72 | 66.7% |
-| Rust | 34 | 31.5% |
-| Python | 2 | 1.9% |
+| C++ | 73 | 67.0% |
+| Rust | 34 | 31.2% |
+| Python | 2 | 1.8% |
 
 ## Progress tracker
 
-**81 / 250 solved (32.4%)**
+**82 / 250 solved (32.8%)**
 
-![Progress](https://progress-bar.xyz/81/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/82/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/25/?scale=100&suffix=%25%20(39/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/26/?scale=100&suffix=%25%20(40/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -43,7 +43,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Advanced Graphs | 0 | 10 | 0.0% |
 | 1-D Dynamic Programming | 5 | 17 | 29.4% |
 | 2-D Dynamic Programming | 2 | 16 | 12.5% |
-| Greedy | 1 | 14 | 7.1% |
+| Greedy | 2 | 14 | 14.3% |
 | Intervals | 1 | 7 | 14.3% |
 | Math & Geometry | 1 | 13 | 7.7% |
 | Bit Manipulation | 3 | 10 | 30.0% |
@@ -343,10 +343,10 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Greedy</strong> (1/14)</summary>
+<summary><strong>Greedy</strong> (2/14)</summary>
 
 - [ ] Maximum Subarray
-- [ ] Jump Game
+- [x] [Jump Game](<Data Structures & Algorithms/jump-game>)
 - [ ] Jump Game II
 - [ ] Gas Station
 - [ ] Hand of Straights
