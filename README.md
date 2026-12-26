@@ -27,26 +27,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
 
-| Pattern | Solved | Total | Percentage |
-|---|---|---|---|
-| Arrays & Hashing | 17 | 22 | 77.3% |
-| Two Pointers | 11 | 13 | 84.6% |
-| Sliding Window | 1 | 9 | 11.1% |
-| Stack | 2 | 15 | 13.3% |
-| Binary Search | 5 | 14 | 35.7% |
-| Linked List | 6 | 14 | 42.9% |
-| Trees | 14 | 23 | 60.9% |
-| Tries | 1 | 4 | 25.0% |
-| Heap / Priority Queue | 0 | 12 | 0.0% |
-| Backtracking | 8 | 16 | 50.0% |
-| Graphs | 3 | 21 | 14.3% |
-| Advanced Graphs | 0 | 10 | 0.0% |
-| 1-D Dynamic Programming | 5 | 17 | 29.4% |
-| 2-D Dynamic Programming | 2 | 16 | 12.5% |
-| Greedy | 4 | 14 | 28.6% |
-| Intervals | 1 | 7 | 14.3% |
-| Math & Geometry | 1 | 13 | 7.7% |
-| Bit Manipulation | 3 | 10 | 30.0% |
+![Progress by pattern](assets/progress-by-pattern.svg)
 
 ---
 
