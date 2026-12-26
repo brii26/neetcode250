@@ -314,7 +314,7 @@
   {
     "pattern": "Trees",
     "name": "Binary Tree Level Order Traversal",
-    "slug": "binary-tree-level-order-traversal",
+    "slug": "level-order-traversal-of-binary-tree",
     "difficulty": "Medium"
   },
   {
@@ -332,7 +332,7 @@
   {
     "pattern": "Trees",
     "name": "Validate Binary Search Tree",
-    "slug": "validate-binary-search-tree",
+    "slug": "valid-binary-search-tree",
     "difficulty": "Medium"
   },
   {

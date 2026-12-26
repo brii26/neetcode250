@@ -42,9 +42,9 @@
   <text x="165.0" y="136.1" text-anchor="middle" class="frac-label">17/22</text>
   <text x="169.0" y="356.0" text-anchor="end" transform="rotate(-45 169.0 356.0)" class="x-label">Arrays &amp; Hashing</text>
   <rect x="202.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="202.0" y="183.7" width="34" height="158.3" rx="4.0" fill="#3b82f6"/>
-  <text x="219.0" y="166.7" text-anchor="middle" class="pct-label">60.9%</text>
-  <text x="219.0" y="178.7" text-anchor="middle" class="frac-label">14/23</text>
+  <rect x="202.0" y="161.1" width="34" height="180.9" rx="4.0" fill="#3b82f6"/>
+  <text x="219.0" y="144.1" text-anchor="middle" class="pct-label">69.6%</text>
+  <text x="219.0" y="156.1" text-anchor="middle" class="frac-label">16/23</text>
   <text x="223.0" y="356.0" text-anchor="end" transform="rotate(-45 223.0 356.0)" class="x-label">Trees</text>
   <rect x="256.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
   <rect x="256.0" y="212.0" width="34" height="130.0" rx="4.0" fill="#3b82f6"/>

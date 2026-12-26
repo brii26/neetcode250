@@ -14,15 +14,15 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 ## Progress tracker
 
-**87 / 250 solved (34.8%)**
+**89 / 250 solved (35.6%)**
 
-![Progress](https://progress-bar.xyz/87/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/89/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/70/?scale=100&suffix=%25%20(42/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/28/?scale=100&suffix=%25%20(43/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/29/?scale=100&suffix=%25%20(45/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -157,7 +157,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Trees</strong> (14/23)</summary>
+<summary><strong>Trees</strong> (16/23)</summary>
 
 - [x] [Invert Binary Tree](<Data Structures & Algorithms/invert-a-binary-tree>)
 - [x] [Maximum Depth of Binary Tree](<Data Structures & Algorithms/depth-of-binary-tree>)
@@ -166,10 +166,10 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Same Tree](<Data Structures & Algorithms/same-binary-tree>)
 - [x] [Subtree of Another Tree](<Data Structures & Algorithms/subtree-of-a-binary-tree>)
 - [x] [Lowest Common Ancestor of a BST](<Data Structures & Algorithms/lowest-common-ancestor-in-binary-search-tree>)
-- [ ] Binary Tree Level Order Traversal
+- [x] [Binary Tree Level Order Traversal](<Data Structures & Algorithms/level-order-traversal-of-binary-tree>)
 - [x] [Binary Tree Right Side View](<Data Structures & Algorithms/binary-tree-right-side-view>)
 - [x] [Count Good Nodes in Binary Tree](<Data Structures & Algorithms/count-good-nodes-in-binary-tree>)
-- [ ] Validate Binary Search Tree
+- [x] [Validate Binary Search Tree](<Data Structures & Algorithms/valid-binary-search-tree>)
 - [ ] Kth Smallest Element in a BST
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
 - [ ] Binary Tree Maximum Path Sum
@@ -388,14 +388,6 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Add Binary
 - [ ] Bitwise AND of Numbers Range
 - [ ] Minimum Array End
-
-</details>
-
-<details>
-<summary><strong>Other / unmapped</strong> (not in the NeetCode 250 catalog)</summary>
-
-- [level-order-traversal-of-binary-tree](<Data Structures & Algorithms/level-order-traversal-of-binary-tree>)
-- [valid-binary-search-tree](<Data Structures & Algorithms/valid-binary-search-tree>)
 
 </details>
 
