@@ -100,7 +100,7 @@ def bar_color(pct):
 def render_pattern_chart(pattern_stats):
     """Render a vertical bar chart (SVG) of completion percentage and solved/total per pattern."""
     n = len(pattern_stats)
-    pad_left = 76
+    pad_left = 84
     pad_right = 32
     pad_top = 82
     plot_h = 260
@@ -282,6 +282,7 @@ def build_section():
         p = (s / t * 100) if t else 0
         pattern_stats.append((pattern, s, t, p))
 
+    pattern_stats.sort(key=lambda item: (-item[3], -item[1]))
     write_pattern_chart(pattern_stats)
     lines.append(f"![Progress by pattern]({CHART_REL_PATH})")
     lines.append("")
