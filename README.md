@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 66 | 64.7% |
-| Rust | 34 | 33.3% |
-| Python | 2 | 2.0% |
+| C++ | 67 | 65.0% |
+| Rust | 34 | 33.0% |
+| Python | 2 | 1.9% |
 
 ## Progress tracker
 
-**78 / 250 solved (31.2%)**
+**79 / 250 solved (31.6%)**
 
-![Progress](https://progress-bar.xyz/78/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/79/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/23/?scale=100&suffix=%25%20(36/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/24/?scale=100&suffix=%25%20(37/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -41,7 +41,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Backtracking | 8 | 16 | 50.0% |
 | Graphs | 3 | 21 | 14.3% |
 | Advanced Graphs | 0 | 10 | 0.0% |
-| 1-D Dynamic Programming | 4 | 17 | 23.5% |
+| 1-D Dynamic Programming | 5 | 17 | 29.4% |
 | 2-D Dynamic Programming | 1 | 16 | 6.2% |
 | Greedy | 1 | 14 | 7.1% |
 | Intervals | 1 | 7 | 14.3% |
@@ -298,7 +298,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>1-D Dynamic Programming</strong> (4/17)</summary>
+<summary><strong>1-D Dynamic Programming</strong> (5/17)</summary>
 
 - [x] [Climbing Stairs](<Data Structures & Algorithms/count-ways-to-climb>)
 - [x] [Min Cost Climbing Stairs](<Data Structures & Algorithms/min-cost-climbing-stairs>)
@@ -307,7 +307,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Longest Palindromic Substring
 - [ ] Palindromic Substrings
 - [ ] Decode Ways
-- [ ] Coin Change
+- [x] [Coin Change](<Data Structures & Algorithms/coin-change>)
 - [ ] Maximum Product Subarray
 - [ ] Word Break
 - [ ] Longest Increasing Subsequence
