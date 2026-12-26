@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 69 | 65.7% |
-| Rust | 34 | 32.4% |
+| C++ | 70 | 66.0% |
+| Rust | 34 | 32.1% |
 | Python | 2 | 1.9% |
 
 ## Progress tracker
 
-**79 / 250 solved (31.6%)**
+**80 / 250 solved (32.0%)**
 
-![Progress](https://progress-bar.xyz/79/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/80/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/24/?scale=100&suffix=%25%20(37/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/25/?scale=100&suffix=%25%20(38/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -42,7 +42,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 | Graphs | 3 | 21 | 14.3% |
 | Advanced Graphs | 0 | 10 | 0.0% |
 | 1-D Dynamic Programming | 5 | 17 | 29.4% |
-| 2-D Dynamic Programming | 1 | 16 | 6.2% |
+| 2-D Dynamic Programming | 2 | 16 | 12.5% |
 | Greedy | 1 | 14 | 7.1% |
 | Intervals | 1 | 7 | 14.3% |
 | Math & Geometry | 1 | 13 | 7.7% |
@@ -321,7 +321,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>2-D Dynamic Programming</strong> (1/16)</summary>
+<summary><strong>2-D Dynamic Programming</strong> (2/16)</summary>
 
 - [x] [Unique Paths](<Data Structures & Algorithms/count-paths>)
 - [ ] Longest Common Subsequence
@@ -335,7 +335,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Burst Balloons
 - [ ] Regular Expression Matching
 - [ ] Unique Paths II
-- [ ] Minimum Path Sum
+- [x] [Minimum Path Sum](<Data Structures & Algorithms/minimum-path-sum>)
 - [ ] Last Stone Weight II
 - [ ] Stone Game
 - [ ] Stone Game II
