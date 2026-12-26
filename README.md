@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 81 | 69.2% |
-| Rust | 34 | 29.1% |
+| C++ | 82 | 69.5% |
+| Rust | 34 | 28.8% |
 | Python | 2 | 1.7% |
 
 ## Progress tracker
 
-**85 / 250 solved (34.0%)**
+**86 / 250 solved (34.4%)**
 
-![Progress](https://progress-bar.xyz/85/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/86/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/68/?scale=100&suffix=%25%20(41/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/28/?scale=100&suffix=%25%20(43/155)&width=300&progress_color=eab308)
@@ -81,7 +81,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Sliding Window</strong> (1/9)</summary>
+<summary><strong>Sliding Window</strong> (2/9)</summary>
 
 - [x] [Best Time to Buy And Sell Stock](<Data Structures & Algorithms/buy-and-sell-crypto>)
 - [ ] Longest Substring Without Repeating Characters
@@ -89,7 +89,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Permutation in String
 - [ ] Minimum Window Substring
 - [ ] Sliding Window Maximum
-- [ ] Contains Duplicate II
+- [x] [Contains Duplicate II](<Data Structures & Algorithms/contains-duplicate-ii>)
 - [ ] Minimum Size Subarray Sum
 - [ ] Find K Closest Elements
 

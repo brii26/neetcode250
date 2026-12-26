@@ -82,30 +82,30 @@
   <text x="597.0" y="272.0" text-anchor="middle" class="frac-label">1/4</text>
   <text x="601.0" y="356.0" text-anchor="end" transform="rotate(-45 601.0 356.0)" class="x-label">Tries</text>
   <rect x="634.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="634.0" y="293.2" width="34" height="48.8" rx="4.0" fill="#f97316"/>
-  <text x="651.0" y="276.2" text-anchor="middle" class="pct-label">18.8%</text>
-  <text x="651.0" y="288.2" text-anchor="middle" class="frac-label">3/16</text>
-  <text x="655.0" y="356.0" text-anchor="end" transform="rotate(-45 655.0 356.0)" class="x-label">2-D Dynamic Programming</text>
+  <rect x="634.0" y="284.2" width="34" height="57.8" rx="4.0" fill="#eab308"/>
+  <text x="651.0" y="267.2" text-anchor="middle" class="pct-label">22.2%</text>
+  <text x="651.0" y="279.2" text-anchor="middle" class="frac-label">2/9</text>
+  <text x="655.0" y="356.0" text-anchor="end" transform="rotate(-45 655.0 356.0)" class="x-label">Sliding Window</text>
   <rect x="688.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="688.0" y="304.9" width="34" height="37.1" rx="4.0" fill="#f97316"/>
-  <text x="705.0" y="287.9" text-anchor="middle" class="pct-label">14.3%</text>
-  <text x="705.0" y="299.9" text-anchor="middle" class="frac-label">3/21</text>
-  <text x="709.0" y="356.0" text-anchor="end" transform="rotate(-45 709.0 356.0)" class="x-label">Graphs</text>
+  <rect x="688.0" y="293.2" width="34" height="48.8" rx="4.0" fill="#f97316"/>
+  <text x="705.0" y="276.2" text-anchor="middle" class="pct-label">18.8%</text>
+  <text x="705.0" y="288.2" text-anchor="middle" class="frac-label">3/16</text>
+  <text x="709.0" y="356.0" text-anchor="end" transform="rotate(-45 709.0 356.0)" class="x-label">2-D Dynamic Programming</text>
   <rect x="742.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
   <rect x="742.0" y="304.9" width="34" height="37.1" rx="4.0" fill="#f97316"/>
   <text x="759.0" y="287.9" text-anchor="middle" class="pct-label">14.3%</text>
-  <text x="759.0" y="299.9" text-anchor="middle" class="frac-label">1/7</text>
-  <text x="763.0" y="356.0" text-anchor="end" transform="rotate(-45 763.0 356.0)" class="x-label">Intervals</text>
+  <text x="759.0" y="299.9" text-anchor="middle" class="frac-label">3/21</text>
+  <text x="763.0" y="356.0" text-anchor="end" transform="rotate(-45 763.0 356.0)" class="x-label">Graphs</text>
   <rect x="796.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="796.0" y="307.3" width="34" height="34.7" rx="4.0" fill="#f97316"/>
-  <text x="813.0" y="290.3" text-anchor="middle" class="pct-label">13.3%</text>
-  <text x="813.0" y="302.3" text-anchor="middle" class="frac-label">2/15</text>
-  <text x="817.0" y="356.0" text-anchor="end" transform="rotate(-45 817.0 356.0)" class="x-label">Stack</text>
+  <rect x="796.0" y="304.9" width="34" height="37.1" rx="4.0" fill="#f97316"/>
+  <text x="813.0" y="287.9" text-anchor="middle" class="pct-label">14.3%</text>
+  <text x="813.0" y="299.9" text-anchor="middle" class="frac-label">1/7</text>
+  <text x="817.0" y="356.0" text-anchor="end" transform="rotate(-45 817.0 356.0)" class="x-label">Intervals</text>
   <rect x="850.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="850.0" y="313.1" width="34" height="28.9" rx="4.0" fill="#f97316"/>
-  <text x="867.0" y="296.1" text-anchor="middle" class="pct-label">11.1%</text>
-  <text x="867.0" y="308.1" text-anchor="middle" class="frac-label">1/9</text>
-  <text x="871.0" y="356.0" text-anchor="end" transform="rotate(-45 871.0 356.0)" class="x-label">Sliding Window</text>
+  <rect x="850.0" y="307.3" width="34" height="34.7" rx="4.0" fill="#f97316"/>
+  <text x="867.0" y="290.3" text-anchor="middle" class="pct-label">13.3%</text>
+  <text x="867.0" y="302.3" text-anchor="middle" class="frac-label">2/15</text>
+  <text x="871.0" y="356.0" text-anchor="end" transform="rotate(-45 871.0 356.0)" class="x-label">Stack</text>
   <rect x="904.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
   <rect x="904.0" y="322.0" width="34" height="20.0" rx="4.0" fill="#f97316"/>
   <text x="921.0" y="305.0" text-anchor="middle" class="pct-label">7.7%</text>
