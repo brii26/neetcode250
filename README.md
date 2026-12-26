@@ -8,28 +8,28 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 71 | 66.4% |
-| Rust | 34 | 31.8% |
+| C++ | 72 | 66.7% |
+| Rust | 34 | 31.5% |
 | Python | 2 | 1.9% |
 
 ## Progress tracker
 
-**80 / 250 solved (32.0%)**
+**81 / 250 solved (32.4%)**
 
-![Progress](https://progress-bar.xyz/80/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/81/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/25/?scale=100&suffix=%25%20(38/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/25/?scale=100&suffix=%25%20(39/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
 
 | Pattern | Solved | Total | Percentage |
 |---|---|---|---|
-| Arrays & Hashing | 16 | 22 | 72.7% |
+| Arrays & Hashing | 17 | 22 | 77.3% |
 | Two Pointers | 11 | 13 | 84.6% |
 | Sliding Window | 1 | 9 | 11.1% |
 | Stack | 2 | 15 | 13.3% |
@@ -53,7 +53,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 ## Solutions by pattern
 
 <details>
-<summary><strong>Arrays & Hashing</strong> (16/22)</summary>
+<summary><strong>Arrays & Hashing</strong> (17/22)</summary>
 
 - [x] [Contains Duplicate](<Data Structures & Algorithms/duplicate-integer>)
 - [x] [Valid Anagram](<Data Structures & Algorithms/is-anagram>)
@@ -73,7 +73,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Sort an Array
 - [x] [Sort Colors](<Data Structures & Algorithms/sort-colors>)
 - [ ] Range Sum Query 2D Immutable
-- [ ] Best Time to Buy And Sell Stock II
+- [x] [Best Time to Buy And Sell Stock II](<Data Structures & Algorithms/best-time-to-buy-and-sell-stock-ii>)
 - [ ] Majority Element II
 - [ ] Subarray Sum Equals K
 - [ ] First Missing Positive
