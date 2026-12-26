@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 77 | 68.1% |
-| Rust | 34 | 30.1% |
-| Python | 2 | 1.8% |
+| C++ | 79 | 68.7% |
+| Rust | 34 | 29.6% |
+| Python | 2 | 1.7% |
 
 ## Progress tracker
 
-**84 / 250 solved (33.6%)**
+**85 / 250 solved (34.0%)**
 
-![Progress](https://progress-bar.xyz/84/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/85/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/67/?scale=100&suffix=%25%20(40/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/27/?scale=100&suffix=%25%20(42/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/28/?scale=100&suffix=%25%20(43/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -302,7 +302,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>2-D Dynamic Programming</strong> (2/16)</summary>
+<summary><strong>2-D Dynamic Programming</strong> (3/16)</summary>
 
 - [x] [Unique Paths](<Data Structures & Algorithms/count-paths>)
 - [ ] Longest Common Subsequence
@@ -315,7 +315,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Edit Distance
 - [ ] Burst Balloons
 - [ ] Regular Expression Matching
-- [ ] Unique Paths II
+- [x] [Unique Paths II](<Data Structures & Algorithms/unique-paths-ii>)
 - [x] [Minimum Path Sum](<Data Structures & Algorithms/minimum-path-sum>)
 - [ ] Last Stone Weight II
 - [ ] Stone Game
