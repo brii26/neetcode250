@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 84 | 70.0% |
-| Rust | 34 | 28.3% |
+| C++ | 85 | 70.2% |
+| Rust | 34 | 28.1% |
 | Python | 2 | 1.7% |
 
 ## Progress tracker
 
-**89 / 250 solved (35.6%)**
+**90 / 250 solved (36.0%)**
 
-![Progress](https://progress-bar.xyz/89/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/90/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/70/?scale=100&suffix=%25%20(42/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/29/?scale=100&suffix=%25%20(45/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/30/?scale=100&suffix=%25%20(46/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -96,12 +96,12 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Stack</strong> (3/15)</summary>
+<summary><strong>Stack</strong> (4/15)</summary>
 
 - [x] [Valid Parentheses](<Data Structures & Algorithms/validate-parentheses>)
 - [ ] Min Stack
 - [ ] Evaluate Reverse Polish Notation
-- [ ] Generate Parentheses
+- [x] [Generate Parentheses](<Data Structures & Algorithms/generate-parentheses>)
 - [ ] Daily Temperatures
 - [ ] Car Fleet
 - [x] [Largest Rectangle in Histogram](<Data Structures & Algorithms/largest-rectangle-in-histogram>)
