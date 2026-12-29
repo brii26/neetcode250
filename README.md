@@ -8,8 +8,8 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 87 | 70.7% |
-| Rust | 34 | 27.6% |
+| C++ | 88 | 71.0% |
+| Rust | 34 | 27.4% |
 | Python | 2 | 1.6% |
 
 ## Progress tracker
@@ -388,6 +388,13 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Add Binary
 - [ ] Bitwise AND of Numbers Range
 - [ ] Minimum Array End
+
+</details>
+
+<details>
+<summary><strong>Other / unmapped</strong> (not in the NeetCode 250 catalog)</summary>
+
+- [search-for-word](<Data Structures & Algorithms/search-for-word>)
 
 </details>
 
