@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 91 | 71.7% |
-| Rust | 34 | 26.8% |
+| C++ | 92 | 71.9% |
+| Rust | 34 | 26.6% |
 | Python | 2 | 1.6% |
 
 ## Progress tracker
 
-**93 / 250 solved (37.2%)**
+**94 / 250 solved (37.6%)**
 
-![Progress](https://progress-bar.xyz/93/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/94/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/73/?scale=100&suffix=%25%20(44/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/75/?scale=100&suffix=%25%20(45/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/30/?scale=100&suffix=%25%20(47/155)&width=300&progress_color=eab308)
@@ -96,7 +96,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Stack</strong> (6/15)</summary>
+<summary><strong>Stack</strong> (7/15)</summary>
 
 - [x] [Valid Parentheses](<Data Structures & Algorithms/validate-parentheses>)
 - [x] [Min Stack](<Data Structures & Algorithms/minimum-stack>)
@@ -105,7 +105,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [ ] Daily Temperatures
 - [ ] Car Fleet
 - [x] [Largest Rectangle in Histogram](<Data Structures & Algorithms/largest-rectangle-in-histogram>)
-- [ ] Baseball Game
+- [x] [Baseball Game](<Data Structures & Algorithms/baseball-game>)
 - [x] [Implement Stack Using Queues](<Data Structures & Algorithms/implement-stack-using-queues>)
 - [x] [Implement Queue using Stacks](<Data Structures & Algorithms/implement-queue-using-stacks>)
 - [ ] Asteroid Collision
