@@ -67,30 +67,30 @@
   <text x="435.0" y="225.6" text-anchor="middle" class="frac-label">6/14</text>
   <text x="439.0" y="356.0" text-anchor="end" transform="rotate(-45 439.0 356.0)" class="x-label">Linked List</text>
   <rect x="472.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="472.0" y="264.0" width="34" height="78.0" rx="4.0" fill="#eab308"/>
-  <text x="489.0" y="247.0" text-anchor="middle" class="pct-label">30.0%</text>
-  <text x="489.0" y="259.0" text-anchor="middle" class="frac-label">3/10</text>
-  <text x="493.0" y="356.0" text-anchor="end" transform="rotate(-45 493.0 356.0)" class="x-label">Bit Manipulation</text>
+  <rect x="472.0" y="255.3" width="34" height="86.7" rx="4.0" fill="#eab308"/>
+  <text x="489.0" y="238.3" text-anchor="middle" class="pct-label">33.3%</text>
+  <text x="489.0" y="250.3" text-anchor="middle" class="frac-label">3/9</text>
+  <text x="493.0" y="356.0" text-anchor="end" transform="rotate(-45 493.0 356.0)" class="x-label">Sliding Window</text>
   <rect x="526.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="526.0" y="265.5" width="34" height="76.5" rx="4.0" fill="#eab308"/>
-  <text x="543.0" y="248.5" text-anchor="middle" class="pct-label">29.4%</text>
-  <text x="543.0" y="260.5" text-anchor="middle" class="frac-label">5/17</text>
-  <text x="547.0" y="356.0" text-anchor="end" transform="rotate(-45 547.0 356.0)" class="x-label">1-D Dynamic Programming</text>
+  <rect x="526.0" y="264.0" width="34" height="78.0" rx="4.0" fill="#eab308"/>
+  <text x="543.0" y="247.0" text-anchor="middle" class="pct-label">30.0%</text>
+  <text x="543.0" y="259.0" text-anchor="middle" class="frac-label">3/10</text>
+  <text x="547.0" y="356.0" text-anchor="end" transform="rotate(-45 547.0 356.0)" class="x-label">Bit Manipulation</text>
   <rect x="580.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="580.0" y="267.7" width="34" height="74.3" rx="4.0" fill="#eab308"/>
-  <text x="597.0" y="250.7" text-anchor="middle" class="pct-label">28.6%</text>
-  <text x="597.0" y="262.7" text-anchor="middle" class="frac-label">4/14</text>
-  <text x="601.0" y="356.0" text-anchor="end" transform="rotate(-45 601.0 356.0)" class="x-label">Greedy</text>
+  <rect x="580.0" y="265.5" width="34" height="76.5" rx="4.0" fill="#eab308"/>
+  <text x="597.0" y="248.5" text-anchor="middle" class="pct-label">29.4%</text>
+  <text x="597.0" y="260.5" text-anchor="middle" class="frac-label">5/17</text>
+  <text x="601.0" y="356.0" text-anchor="end" transform="rotate(-45 601.0 356.0)" class="x-label">1-D Dynamic Programming</text>
   <rect x="634.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="634.0" y="277.0" width="34" height="65.0" rx="4.0" fill="#eab308"/>
-  <text x="651.0" y="260.0" text-anchor="middle" class="pct-label">25.0%</text>
-  <text x="651.0" y="272.0" text-anchor="middle" class="frac-label">1/4</text>
-  <text x="655.0" y="356.0" text-anchor="end" transform="rotate(-45 655.0 356.0)" class="x-label">Tries</text>
+  <rect x="634.0" y="267.7" width="34" height="74.3" rx="4.0" fill="#eab308"/>
+  <text x="651.0" y="250.7" text-anchor="middle" class="pct-label">28.6%</text>
+  <text x="651.0" y="262.7" text-anchor="middle" class="frac-label">4/14</text>
+  <text x="655.0" y="356.0" text-anchor="end" transform="rotate(-45 655.0 356.0)" class="x-label">Greedy</text>
   <rect x="688.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
-  <rect x="688.0" y="284.2" width="34" height="57.8" rx="4.0" fill="#eab308"/>
-  <text x="705.0" y="267.2" text-anchor="middle" class="pct-label">22.2%</text>
-  <text x="705.0" y="279.2" text-anchor="middle" class="frac-label">2/9</text>
-  <text x="709.0" y="356.0" text-anchor="end" transform="rotate(-45 709.0 356.0)" class="x-label">Sliding Window</text>
+  <rect x="688.0" y="277.0" width="34" height="65.0" rx="4.0" fill="#eab308"/>
+  <text x="705.0" y="260.0" text-anchor="middle" class="pct-label">25.0%</text>
+  <text x="705.0" y="272.0" text-anchor="middle" class="frac-label">1/4</text>
+  <text x="709.0" y="356.0" text-anchor="end" transform="rotate(-45 709.0 356.0)" class="x-label">Tries</text>
   <rect x="742.0" y="82" width="34" height="260" rx="4" fill="#161b22"/>
   <rect x="742.0" y="293.2" width="34" height="48.8" rx="4.0" fill="#f97316"/>
   <text x="759.0" y="276.2" text-anchor="middle" class="pct-label">18.8%</text>

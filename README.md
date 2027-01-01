@@ -8,21 +8,21 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 93 | 72.1% |
-| Rust | 34 | 26.4% |
-| Python | 2 | 1.6% |
+| C++ | 94 | 72.3% |
+| Rust | 34 | 26.2% |
+| Python | 2 | 1.5% |
 
 ## Progress tracker
 
-**94 / 250 solved (37.6%)**
+**95 / 250 solved (38.0%)**
 
-![Progress](https://progress-bar.xyz/94/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/95/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
 ![Easy](https://progress-bar.xyz/75/?scale=100&suffix=%25%20(45/60)&width=300&progress_color=22c55e)
 
 **Medium**  
-![Medium](https://progress-bar.xyz/30/?scale=100&suffix=%25%20(47/155)&width=300&progress_color=eab308)
+![Medium](https://progress-bar.xyz/31/?scale=100&suffix=%25%20(48/155)&width=300&progress_color=eab308)
 
 **Hard**  
 ![Hard](https://progress-bar.xyz/6/?scale=100&suffix=%25%20(2/35)&width=300&progress_color=ef4444)
@@ -81,10 +81,10 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Sliding Window</strong> (2/9)</summary>
+<summary><strong>Sliding Window</strong> (3/9)</summary>
 
 - [x] [Best Time to Buy And Sell Stock](<Data Structures & Algorithms/buy-and-sell-crypto>)
-- [ ] Longest Substring Without Repeating Characters
+- [x] [Longest Substring Without Repeating Characters](<Data Structures & Algorithms/longest-substring-without-duplicates>)
 - [ ] Longest Repeating Character Replacement
 - [ ] Permutation in String
 - [ ] Minimum Window Substring
