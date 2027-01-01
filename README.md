@@ -8,18 +8,18 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 
 | Language | Files | Percentage |
 |---|---|---|
-| C++ | 88 | 71.0% |
-| Rust | 34 | 27.4% |
+| C++ | 89 | 71.2% |
+| Rust | 34 | 27.2% |
 | Python | 2 | 1.6% |
 
 ## Progress tracker
 
-**90 / 250 solved (36.0%)**
+**91 / 250 solved (36.4%)**
 
-![Progress](https://progress-bar.xyz/90/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
+![Progress](https://progress-bar.xyz/91/?scale=250&suffix=%20/%20250&width=300&progress_color=ffffff)
 
 **Easy**  
-![Easy](https://progress-bar.xyz/70/?scale=100&suffix=%25%20(42/60)&width=300&progress_color=22c55e)
+![Easy](https://progress-bar.xyz/72/?scale=100&suffix=%25%20(43/60)&width=300&progress_color=22c55e)
 
 **Medium**  
 ![Medium](https://progress-bar.xyz/30/?scale=100&suffix=%25%20(46/155)&width=300&progress_color=eab308)
@@ -117,7 +117,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 </details>
 
 <details>
-<summary><strong>Binary Search</strong> (5/14)</summary>
+<summary><strong>Binary Search</strong> (6/14)</summary>
 
 - [x] [Binary Search](<Data Structures & Algorithms/binary-search>)
 - [x] [Search a 2D Matrix](<Data Structures & Algorithms/search-2d-matrix>)
@@ -126,7 +126,7 @@ This is my NeetCode 250 tracker, made for fun to keep myself accountable while g
 - [x] [Search in Rotated Sorted Array](<Data Structures & Algorithms/find-target-in-rotated-sorted-array>)
 - [x] [Time Based Key-Value Store](<Data Structures & Algorithms/time-based-key-value-store>)
 - [ ] Median of Two Sorted Arrays
-- [ ] Search Insert Position
+- [x] [Search Insert Position](<Data Structures & Algorithms/search-insert-position>)
 - [ ] Guess Number Higher Or Lower
 - [ ] Sqrt(x)
 - [ ] Capacity to Ship Packages Within D Days
